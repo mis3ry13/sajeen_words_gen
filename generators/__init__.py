@@ -1,5 +1,5 @@
-from .word_gen import gen_native
+from .word_gen import gen_native_noun
 
 __all__ = [
-    "gen_native"
+    "gen_native_noun"
 ]
